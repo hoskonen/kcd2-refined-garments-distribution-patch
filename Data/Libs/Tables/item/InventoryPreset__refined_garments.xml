@@ -733,589 +733,138 @@
 			<PresetItem Name="BootsAnkle04_rg_broC" Amount="1" Quality="4" Condition="1" />
 		</InventoryPreset>
 
+		<!-- ========================================================= -->
+		<!-- REFINED GARMENTS - TAILOR DISTRIBUTION                    -->
+		<!-- ========================================================= -->
 
 
+		<!-- ========================================================= -->
+		<!-- BARTOSEK                                                   -->
+		<!-- Regional / smaller selection                              -->
+		<!-- Approx. RG items: 7                                       -->
+		<!-- ========================================================= -->
 
+		<InventoryPreset Name="inventory_shop_bartosekTailor" Mode="All" Health="1">
+			<InventoryPresetRef Name="inventory_refinedGarments_habit01" />
+			<InventoryPresetRef Name="inventory_refinedGarments_hood11" />
 
-		ORIGINAL DOWN ->
-
-
-
-		<InventoryPreset Name="inventory_shop_tailorRadnicniStand" Mode="All" Health="1" >
-			<PresetItem Name="money" Amount="3500" />
-			<InventoryPresetRef Name="inventory_femaleTailorClothing" />
-			<!-- clothing -->
-			<PresetItem Name="Cap02_m09_B" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Cap09_m02_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Cap15_m01_D" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Cap21_m09_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Cap23_m03_B" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Cap24_m09_B" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Cap30_m07_D" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Coat02_m10_D" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Coat02_m12_D" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Coat04_m03_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Coat04_m08_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Coat07_m04_B" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="CoifCap01_m02_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="CoifCap01_m08_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Hood01_m10_D" Amount="1" Quality="2" Condition="1" />						
-			<PresetItem Name="HoseJoined01_m09_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="HoseJoined01_m14_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="HoseSeparate01_m01_D" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="HoseSeparate01_m03_D" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="HoseSeparate01_m18_D" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="TunicLong01_m02_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="TunicLong01_m10_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="TunicLong01_m12_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="TunicLong04_m07_D" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="TunicShort01_m01_D" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="TunicShort01_m03_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="TunicShort02_m06_D" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="TunicShort02_m07_D" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="TunicShort08_m06_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Waffenrock08_m02_B" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Waffenrock08_m08_B" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Hood11_m01_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Hood11_m06_C" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Hood11_m12_C" Amount="1" Quality="2" Condition="1" />			
-			
-			<!-- Fishbone Hoods -->
-			<PresetItem Name="Hood11_m64_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_m65_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_m66_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_m67_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_m64_B" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_m65_B" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood03_m64_A" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood03_m65_A" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood03_m66_A" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood03_m67_A" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood03_m68_A" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood03_m69_A" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood03_m70_A" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood03_m71_A" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood12_m64_A" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood12_m65_A" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood01_m64_D" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood01_m65_D" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood01_m66_D" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood01_m67_D" Amount="1" Quality="4" Condition="1" />			
-			<PresetItem Name="Hood02_m64_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood02_m65_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood02_m66_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood02_m67_C" Amount="1" Quality="4" Condition="1" />			
-			<PresetItem Name="HoodGodwin_m64" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_m65" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_m66" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_m67" Amount="1" Quality="4" Condition="1" />			
-			<PresetItem Name="Hood06_m64_B" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood06_m65_B" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood06_m66_B" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood06_m67_B" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood06_m68_B" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood06_m69_B" Amount="1" Quality="4" Condition="1" />				
-			<PresetItem Name="Hood07_m64_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood07_m65_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood07_m66_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood07_m67_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood07_m68_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood07_m69_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood07_m70_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood07_m71_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood07_m72_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood07_m73_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood07_m74_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood07_m75_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood04_m64_E" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood04_m65_E" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood04_m66_E" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood04_m67_E" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood08_m64_D" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood08_m65_D" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood08_m66_D" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood08_m67_D" Amount="1" Quality="4" Condition="1" />			
-			<PresetItem Name="Hood09_m64_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood09_m65_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood09_m66_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood09_m67_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood09_m68_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood09_m69_C" Amount="1" Quality="4" Condition="1" />			
-			<PresetItem Name="HoodSemin_m64" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodSemin_m65" Amount="1" Quality="4" Condition="1" />			
-			<PresetItem Name="Hood13_m64_B" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood13_m65_B" Amount="1" Quality="4" Condition="1" />			
-			<PresetItem Name="HoodLegate_m64" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_m65" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_m66" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_m67" Amount="1" Quality="4" Condition="1" />
-
-			<PresetItem Name="HoodSigismund_m64" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodSigismund_m65" Amount="1" Quality="4" Condition="1" />
-						
-			<!-- Refined Garments -->			
-			<!-- Habit01 -->
-			<PresetItem Name="Habit01_rg_m01" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m02" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m03" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m04" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m05" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m06" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m07" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m08" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m09" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m10" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m11" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m12" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m13" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m14" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m15" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m16" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m17" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m18" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m19" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m20" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m21" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m22" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m23" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m24" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m25" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m26" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m27" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m28" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m29" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m30" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m31" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m32" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m33" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit01_rg_m34" Amount="1" Quality="4" Condition="1" />
-
-			<!-- Habit02 -->
-			<PresetItem Name="Habit02_rg_m01" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m02" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m03" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m04" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m05" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m06" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m07" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m08" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m09" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m10" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m11" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m12" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m13" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m14" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m15" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m16" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m17" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m18" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m19" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m20" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m21" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m22" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m23" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m24" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Habit02_rg_m25" Amount="1" Quality="4" Condition="1" />								
-
-			<!-- Vavak -->
-			<PresetItem Name="Vavak_rg_m01" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m02" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m03" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m04" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m05" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m06" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m07" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m08" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m09" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m10" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m11" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m12" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m13" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m14" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m15" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m16" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Vavak_rg_m17" Amount="1" Quality="4" Condition="1" />
-
-			<!-- Fitted01 -->
-			<PresetItem Name="Fitted01_rg_m01" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted01_rg_m02" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted01_rg_m03" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted01_rg_m04" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted01_rg_m05" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted01_rg_m06" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted01_rg_m07" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted01_rg_m08" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted01_rg_m09" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted01_rg_m10" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted01_rg_m11" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted01_rg_m12" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted01_rg_m13" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted01_rg_m14" Amount="1" Quality="4" Condition="1" />						
-
-			<!-- Fitted02 -->
-			<PresetItem Name="Fitted02_rg_m01" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_m02" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_m03" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_m04" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_m05" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_m06" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_m07" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_m08" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_m09" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_m10" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_m11" Amount="1" Quality="4" Condition="1" />
-					
-			<!-- Caftan -->
-			<PresetItem Name="Caftan02_rg_m01" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m02" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m03" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m04" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m05" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m06" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m07" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m08" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m09" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m10" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m11" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m12" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m13" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m14" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m15" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m16" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m17" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m18" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m19" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m20" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m21" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Caftan02_rg_m22" Amount="1" Quality="4" Condition="1" />
-			
-			<!-- Brabant's Coat -->
-			<PresetItem Name="CoatBrabant_rg_m01" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatBrabant_rg_m02" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatBrabant_rg_m03" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatBrabant_rg_m04" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatBrabant_rg_m05" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatBrabant_rg_m06" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatBrabant_rg_m07" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatBrabant_rg_m08" Amount="1" Quality="4" Condition="1" />
-			
-			<!-- Musa's Coat -->
-			<PresetItem Name="CoatMusa_m01" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatMusa_m02" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatMusa_m03" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatMusa_m04" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatMusa_m05" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatMusa_m06" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatMusa_m07" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatMusa_m08" Amount="1" Quality="4" Condition="1" />
-			
-			<!-- Capon's Hose -->
-			<PresetItem Name="HoseJoined_rg_m01" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoseJoined_rg_m02" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoseJoined_rg_m03" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoseJoined_rg_m04" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoseJoined_rg_m05" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoseJoined_rg_m06" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoseJoined_rg_m07" Amount="1" Quality="4" Condition="1" />
-
-			<!-- HoodLegate -->
-			<PresetItem Name="HoodLegate_rg_m01" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m02" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m03" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m04" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m05" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m06" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m07" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m08" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m09" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m10" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m11" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m12" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m13" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m14" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m15" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m16" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m17" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m18" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m19" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m20" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m21" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodLegate_rg_m22" Amount="1" Quality="4" Condition="1" />			
-
-			<!-- Hood11 -->
-			<PresetItem Name="Hood11_rg_m01" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m02" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m03" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m04" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m05" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m06" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m07" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m08" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m09" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m10" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m11" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m12" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m13" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m14" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m15" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m16" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m17" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m18" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m19" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m20" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m21" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood11_rg_m22" Amount="1" Quality="4" Condition="1" />						
-
-			<!-- HoodGodwin -->
-			<PresetItem Name="HoodGodwin_rg_m01" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m02" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m03" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m04" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m05" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m06" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m07" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m08" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m09" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m10" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m11" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m12" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m13" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m14" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m15" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m16" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m17" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m18" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m19" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m20" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m21" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodGodwin_rg_m22" Amount="1" Quality="4" Condition="1" />
-
-			<!-- HoodIstvan -->
-			<PresetItem Name="HoodIstvan_rg_m01" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m02" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m03" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m04" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m05" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m06" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m07" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m08" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m09" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m10" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m11" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m12" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m13" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m14" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m15" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m16" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m17" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m18" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m19" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m20" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m21" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="HoodIstvan_rg_m22" Amount="1" Quality="4" Condition="1" />
-
-			<!-- Gloves -->
-			<PresetItem Name="Gloves_rg_m01" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m02" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m03" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m04" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m05" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m06" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m07" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m08" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m09" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m10" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m11" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m12" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m13" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m14" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m15" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m16" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m17" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m18" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m19" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m20" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m21" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m22" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m23" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m24" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m25" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m26" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m27" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m28" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m29" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m30" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Gloves_rg_m31" Amount="1" Quality="4" Condition="1" />			
-
-			<!-- Burgher's Hood -->
-			<PresetItem Name="Hood05_rg_cha_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_rut_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_sas_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_vav_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_han_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_sar_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_pbd_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_pau_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_bla_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_whi_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_red_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_ora_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_yel_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_gre_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_blu_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_pur_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_lbd_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_lor_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_lgm_C" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Hood05_rg_lbr_C" Amount="1" Quality="4" Condition="1" />
-
-			<!-- Lichtenstein's Cap -->
-			<PresetItem Name="CapLicht_rg_blaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapLicht_rg_whiC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapLicht_rg_redC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapLicht_rg_oraC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapLicht_rg_yelC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapLicht_rg_greC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapLicht_rg_bluC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapLicht_rg_purC" Amount="1" Quality="4" Condition="1" />
-	
-	
-			<!-- Legate's Cap -->
-			<PresetItem Name="CapLegate_rg_blaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapLegate_rg_whiC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapLegate_rg_redC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapLegate_rg_oraC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapLegate_rg_yelC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapLegate_rg_greC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapLegate_rg_bluC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapLegate_rg_purC" Amount="1" Quality="4" Condition="1" />
-	
-			<!-- Jobst's Cap -->
-			<PresetItem Name="CapJobst_rg_blaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapJobst_rg_whiC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapJobst_rg_redC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapJobst_rg_oraC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapJobst_rg_yelC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapJobst_rg_greC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapJobst_rg_bluC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CapJobst_rg_purC" Amount="1" Quality="4" Condition="1" />
-			
-			<!-- Sigismund's Chain -->
-			<PresetItem Name="Sigichain_rg_golC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Sigichain_rg_gdaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Sigichain_rg_aulC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Sigichain_rg_psiC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Sigichain_rg_idbC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Sigichain_rg_preC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Sigichain_rg_imcC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Sigichain_rg_pebC" Amount="1" Quality="4" Condition="1" />
-			
-			<!-- Jobst's Coat -->
-			<PresetItem Name="CoatJobst_rg_blaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatJobst_rg_whiC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatJobst_rg_redC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatJobst_rg_chaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatJobst_rg_yelC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatJobst_rg_greC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatJobst_rg_bluC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatJobst_rg_purC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatJobst_rg_fisC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="CoatJobst_rg_vgdC" Amount="1" Quality="4" Condition="1" />
-
-			<!-- Embroidered Coat -->
-			<PresetItem Name="Coat11_rg_blaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_whiC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_redC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_oraC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_yelC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_greC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_bluC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_purC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_chaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_fisC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_silC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_vavC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_rutC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_sabC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_sarC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Coat11_rg_rosC" Amount="1" Quality="4" Condition="1" />
-			
-			<!-- 1.4 Boots -->
-			<PresetItem Name="BootsKnee05_rg_blaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="BootsKnee05_rg_broC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="BootsAnkle03_rg_blaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="BootsAnkle03_rg_broC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="BootsKnee03_rg_blaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="BootsKnee03_rg_broC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="BootsKnee01_rg_blaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="BootsKnee01_rg_broC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="BootsKnee06_rg_blaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="BootsKnee06_rg_broC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="BootsKnee02_rg_blaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="BootsKnee02_rg_broC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="BootsAnkle04_rg_blaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="BootsAnkle04_rg_broC" Amount="1" Quality="4" Condition="1" />	
-
-			<!-- Fitted Coat S Base -->
-			<PresetItem Name="Fitted02_rg_blaC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_whiC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_redC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_oraC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_yelC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_greC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_bluC" Amount="1" Quality="4" Condition="1" />
-			<PresetItem Name="Fitted02_rg_purC" Amount="1" Quality="4" Condition="1" />
-												
-			
-			<!-- Refined Garments End -->			
-
-			<!-- armor -->
-			<PresetItem Name="GambesonShort01_m02_D2" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="GambesonShort01_m12_B2" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="GambesonShort02_m05_E1" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Gloves02_m06_D3" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Gloves02_m08_D3" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Gloves05_m01_B2" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Gloves05_m06_B2" Amount="1" Quality="2" Condition="1" />
-			<!-- ointment -->
-			<PresetItem Name="repairKit_tailorsSmall" Amount="5" Health="1" />
-			<PresetItem Name="repairKit_armourSmall" Amount="5" Health="1" />
-			<!-- belts and pouches -->
-			<PresetItem Name="Pouch_test_3slot" Amount="1" />
-			<PresetItem Name="belt_3slot" Amount="1" />
-			<!-- horse -->
-			<PresetItem Name="Caparison01_m06" Amount="1" Quality="3" Condition="1" />
-			<PresetItem Name="Caparison01_m07" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="Caparison01_m08" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison02_m11" Amount="1" Quality="3" Condition="1" />
-			<PresetItem Name="NobleCaparison02_m12" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison02_m13" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison02_m14" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison03_m11" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison03_m12" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison03_m13" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison03_m14" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison05_m01" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison05_m02" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison05_m03" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison05_m04" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison05_m05" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison05_m06" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison07_m04" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison07_m05" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="NobleCaparison07_m06" Amount="1" Quality="3" Condition="1" />
-			<PresetItem Name="NobleCaparison07_m07" Amount="1" Quality="3" Condition="1" />
-			<PresetItem Name="NobleCaparison07_m08" Amount="1" Quality="3" Condition="1" />
-			<PresetItem Name="PaddedCaparison04_m01" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="PaddedCaparison04_m02" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="PaddedCaparison04_m03" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="PaddedCaparison04_m04" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="PaddedCaparison04_m05" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="PaddedCaparison05_m04" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="PaddedCaparison05_m05" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="PaddedCaparison05_m06" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="PaddedCaparison05_m07" Amount="1" Quality="2" Condition="1" />
-			<PresetItem Name="PaddedCaparison05_m08" Amount="1" Quality="3" Condition="1" />
+			<!-- distinctive -->
+			<InventoryPresetRef Name="inventory_refinedGarments_godwinHoods" />
 		</InventoryPreset>
+
+
+		<!-- ========================================================= -->
+		<!-- MISKOVICE                                                  -->
+		<!-- Regional but broader everyday selection                   -->
+		<!-- Approx. RG items: 10                                      -->
+		<!-- ========================================================= -->
+
+		<InventoryPreset Name="inventory_shop_tailorMiskovice" Mode="All" Health="1">
+			<InventoryPresetRef Name="inventory_refinedGarments_habit02" />
+			<InventoryPresetRef Name="inventory_refinedGarments_vavak" />
+			<InventoryPresetRef Name="inventory_refinedGarments_gloves" />
+
+			<!-- distinctive -->
+			<InventoryPresetRef Name="inventory_refinedGarments_istvanHoods" />
+		</InventoryPreset>
+
+
+		<!-- ========================================================= -->
+		<!-- KUTTENBERG HORSE MARKET                                    -->
+		<!-- Strong city selection                                     -->
+		<!-- Approx. RG items: 13                                      -->
+		<!-- ========================================================= -->
+
+		<InventoryPreset Name="inventory_shop_tailorKonskyTrh" Mode="All" Health="1">
+			<InventoryPresetRef Name="inventory_refinedGarments_fitted01" />
+			<InventoryPresetRef Name="inventory_refinedGarments_caftans" />
+			<InventoryPresetRef Name="inventory_refinedGarments_burgherHoods" />
+
+			<!-- wealthy -->
+			<InventoryPresetRef Name="inventory_refinedGarments_brabantCoats" />
+
+			<!-- prestige -->
+			<InventoryPresetRef Name="inventory_refinedGarments_musaCoats" />
+			<InventoryPresetRef Name="inventory_refinedGarments_legateHoods" />
+		</InventoryPreset>
+
+
+		<!-- ========================================================= -->
+		<!-- RADNICNI STAND                                             -->
+		<!-- Good general city clothing                                -->
+		<!-- Approx. RG items: 11                                      -->
+		<!-- ========================================================= -->
+
+		<InventoryPreset Name="inventory_shop_tailorRadnicniStand" Mode="All" Health="1">
+			<InventoryPresetRef Name="inventory_refinedGarments_fitted02" />
+			<InventoryPresetRef Name="inventory_refinedGarments_fitted02Base" />
+			<InventoryPresetRef Name="inventory_refinedGarments_hood11" />
+			<InventoryPresetRef Name="inventory_refinedGarments_gloves" />
+
+			<!-- prestige -->
+			<InventoryPresetRef Name="inventory_refinedGarments_lichtensteinCaps" />
+		</InventoryPreset>
+
+
+		<!-- ========================================================= -->
+		<!-- RADNICNI CORNER                                            -->
+		<!-- Wealthy / fashionable                                     -->
+		<!-- Approx. RG items: 13                                      -->
+		<!-- ========================================================= -->
+
+		<InventoryPreset Name="inventory_shop_tailorRadnicniCorner" Mode="All" Health="1">
+			<InventoryPresetRef Name="inventory_refinedGarments_habit01" />
+			<InventoryPresetRef Name="inventory_refinedGarments_fitted01" />
+			<InventoryPresetRef Name="inventory_refinedGarments_burgherHoods" />
+
+			<!-- wealthy -->
+			<InventoryPresetRef Name="inventory_refinedGarments_embroideredCoats" />
+
+			<!-- prestige -->
+			<InventoryPresetRef Name="inventory_refinedGarments_jobstCoats" />
+			<InventoryPresetRef Name="inventory_refinedGarments_jobstCaps" />
+		</InventoryPreset>
+
+
+		<!-- ========================================================= -->
+		<!-- RADNICNI MIDDLE                                            -->
+		<!-- Richest / broad prestige selection                        -->
+		<!-- Approx. RG items: 14                                      -->
+		<!-- ========================================================= -->
+
+		<InventoryPreset Name="inventory_shop_tailorRadnicniMiddle" Mode="All" Health="1">
+			<InventoryPresetRef Name="inventory_refinedGarments_habit02" />
+			<InventoryPresetRef Name="inventory_refinedGarments_vavak" />
+			<InventoryPresetRef Name="inventory_refinedGarments_caftans" />
+
+			<!-- wealthy -->
+			<InventoryPresetRef Name="inventory_refinedGarments_brabantCoats" />
+			<InventoryPresetRef Name="inventory_refinedGarments_caponsHose" />
+
+			<!-- prestige -->
+			<InventoryPresetRef Name="inventory_refinedGarments_legateCaps" />
+			<InventoryPresetRef Name="inventory_refinedGarments_sigismundChains" />
+		</InventoryPreset>
+
+		<!-- ========================================================= -->
+		<!-- REFINED GARMENTS - SHOEMAKER DISTRIBUTION                 -->
+		<!-- ========================================================= -->
+
+		<InventoryPreset Name="inventory_shop_shoemakerRatbor" Mode="All" Health="1">
+			<InventoryPresetRef Name="inventory_refinedGarments_boots" />
+		</InventoryPreset>
+
+		<InventoryPreset Name="inventory_shop_shoemakerVysoka" Mode="All" Health="1">
+			<InventoryPresetRef Name="inventory_refinedGarments_boots" />
+		</InventoryPreset>
+
+		<InventoryPreset Name="inventory_shop_shoemakerRadnicniMiddle" Mode="All" Health="1">
+			<InventoryPresetRef Name="inventory_refinedGarments_boots" />
+		</InventoryPreset>
+
+		<InventoryPreset Name="inventory_shop_shoemakerRadnicniCrossroad" Mode="All" Health="1">
+			<InventoryPresetRef Name="inventory_refinedGarments_boots" />
+		</InventoryPreset>
+
 	</InventoryPresets>
 </database>
